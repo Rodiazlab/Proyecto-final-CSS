@@ -1,0 +1,87 @@
+<!doctype html>
+<html class="no-js" lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Registro | Conquer Academy</title>
+  <meta name="description" content="Regístrate en Conquer Academy y accede a nuestra academia online.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="icon" href="img/favicon.png" sizes="any">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body>
+  <header class="site-header">
+    <figure class="site-header__logo">
+      <img src="img/banner.png" alt="Logo de Conquer Blocks">
+    </figure>
+
+    <nav class="site-nav">
+      <ul class="site-nav__list">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Home</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="Quienes-somos.html">Quienes somos</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="Cursos.html">Cursos</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="Blog.html">Blog</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="Registro.html">Registro</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="Login.html">Login</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="Contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="auth">
+      <div class="auth__content">
+        <h1 class="auth__title">Regístrate</h1>
+        <p class="auth__text">Accede a nuestra academia rellenando el siguiente formulario de registro.</p>
+      </div>
+
+      <form class="form" action="#" method="post" enctype="multipart/form-data">
+        <div class="form__group">
+          <label class="form__label" for="name">Nombre completo</label>
+          <input class="form__input" type="text" name="name" id="name">
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="birthday">Fecha de nacimiento</label>
+          <input class="form__input" type="date" name="birthday" id="birthday">
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="email">Email</label>
+          <input class="form__input" type="email" name="email" id="email" required>
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="address">Dirección</label>
+          <input class="form__input" type="text" name="address" id="address">
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="web">Página web</label>
+          <input class="form__input" type="url" name="web" id="web">
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="photo">Foto</label>
+          <input class="form__input" type="file" name="photo" id="photo">
+        </div>
+
+        <div class="form__group">
+          <label class="form__label" for="bio">Biografía</label>
+          <textarea class="form__input form__textarea" name="bio" id="bio" rows="5"></textarea>
+        </div>
+
+        <button class="btn form__btn" type="submit">Crear cuenta</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">© 2023 - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
